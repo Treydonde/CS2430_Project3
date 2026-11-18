@@ -60,18 +60,18 @@ TBD
   - **Evidence:** [Commit 2179cdb](https://github.com/Treydonde/CS2430_Project3/commit/2179cdbe86cc88afff9ec11b344db2d69954477e)
 
 - [x] **Task 5: Create report**
-  - **Status:** Pending...
+  - **Status:** Completed
   - **Assigned To:** Alain
   - **Evidence:** N/A
 
 - [x] **Task 6: Create video**
-  - **Status:** Pending...
+  - **Status:** Completed
   - **Assigned To:** All
   - **Evidence:** N/A
      
-- [] **Task 7: Gather all submission documents required**
-  - **Status:** Pending...
-  - **Assigned To:** Unknown
+- [x] **Task 7: Gather all submission documents required**
+  - **Status:** Completed
+  - **Assigned To:** All
   - **Evidence:** N/A
 
 
